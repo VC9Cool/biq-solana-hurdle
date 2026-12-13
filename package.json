@@ -1,0 +1,35 @@
+{
+  "name": "biq-solana-hurdle",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "dependencies": {
+    "@solana/spl-token": "0.4.15",
+    "@solana/web3.js": "1.98.4",
+    "bs58": "6.0.0",
+    "solana-agent-kit": "2.0.10",
+    "zod": "4.6.7"
+  },
+  "scripts": {
+    "test": "node --no-addons --test test/*.test.mjs buyer/payment.test.mjs",
+    "demo": "node --no-addons cli.mjs demo",
+    "quote": "node buyer/cli.mjs quote",
+    "free": "node --no-addons cli.mjs free",
+    "report": "node --no-addons cli.mjs report",
+    "reconcile": "node --no-addons cli.mjs reconcile"
+  },
+  "overrides": {
+    "ws": "8.23.0",
+    "solana-agent-kit": {
+      "@openai/agents": "0.23.2",
+      "@langchain/core": "1.5.4",
+      "ai": "7.1.5",
+      "zod": "4.6.7"
+    },
+    "jayson": "5.1.0"
+  }
+}
